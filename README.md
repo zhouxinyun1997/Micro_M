@@ -36,4 +36,4 @@ python analysis.py
 - A narrative text report with counts, top pairs, and per-microbe statistics (`分析报告.txt`).
 
 ## License
-This project does not currently specify a license. Add one before publishing if needed.
+Copyright 2025. All rights reserved. For research and educational use only.
