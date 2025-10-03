@@ -33,7 +33,8 @@ python analysis.py
 - Comprehensive correlation and p-value matrices (`CSV`).
 - Heatmaps visualizing the full matrix and filtered subsets (`PNG`).
 - Bar and scatter plots showing top associations (`PNG`).
-- A narrative text report with counts, top pairs, and per-microbe statistics (`分析报告.txt`).
+- A narrative text report with counts, top pairs, and per-microbe statistics (`report.txt`).
 
 ## License
 Copyright 2025. All rights reserved. For research and educational use only.
+
