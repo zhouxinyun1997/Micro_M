@@ -217,7 +217,7 @@ def generate_comprehensive_report(microbes, metabolites, corr_df, p_df, results)
     """分析报告"""
     
     output_dir = Path('output')
-    report_file = output_dir / '分析报告.txt'
+    report_file = output_dir / 'report.txt'
     
     with open(report_file, 'w', encoding='utf-8') as f:
         f.write("微生物-代谢物关联分析报告 (output版本)\n")
@@ -330,4 +330,5 @@ def main():
     print("\n 分析完成!")
 
 if __name__ == "__main__":
+
     main() 
